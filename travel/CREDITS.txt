@@ -1,0 +1,22 @@
+Shanyu Travel | Interactive membership prototype
+
+All member names, balances, invitations, itineraries, prices and rewards are illustrative.
+This browser-only demo does not process payments, bookings or personal information.
+
+Destination photography is used under the Unsplash License.
+https://unsplash.com/license
+
+island.webp    Aleks Habarovs
+https://unsplash.com/photos/two-longtail-boats-float-in-clear-turquoise-water-near-cliffs-h07upO-SveU
+
+fuji.webp      Fabio Montello
+https://unsplash.com/photos/pagoda-with-mount-fuji-and-cherry-blossoms-Y0A9rXbn4x0
+
+karst.webp     Willian Justen de Vasconcellos
+https://unsplash.com/photos/karst-mountains-and-river-near-a-village-at-sunrise-vG6-pbX7024
+
+sayram.webp    Sean Wang
+https://unsplash.com/photos/snow-capped-mountains-overlook-a-frozen-lake-under-a-clear-sky-L4Uj4ZlyrUg
+
+The brand mark, alpine railway, gift, avatar and interface icons are original SVG artwork for this prototype.
+QR images encode public demo URLs without customer data.
