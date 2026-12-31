@@ -42,3 +42,12 @@
 .route-detail .tours{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:360px){.route-dock{gap:5px;padding-inline:8px}.route-join{padding-inline:8px;font-size:14px}.route-panel{padding:14px}}
 @media(min-width:900px){.route-detail{gap:18px}.route-panel{padding:25px}.route-breadcrumb{max-width:760px;margin:auto}.route-dock{gap:25px}.route-panel h2{font-size:21px}.route-panel h1{font-size:27px}}
+
+.photo-credit{display:block;margin:5px 3px 1px;font-size:11px;line-height:1.6;color:var(--mute);overflow-wrap:anywhere}
+.photo-credit a{text-decoration:underline;color:var(--green)}
+.route-gallery{display:grid;gap:15px;margin-top:15px}
+.route-gallery figure{margin:0;border:1px solid var(--line);border-radius:15px;overflow:hidden;background:#f8faf9}
+.route-gallery figure img{display:block;width:100%;height:auto;max-height:400px;object-fit:cover}
+.route-gallery figcaption{padding:10px 12px;color:var(--ink);font-size:14px}
+.route-gallery figcaption .photo-credit{margin:4px 0 0}
+@media(min-width:660px){.route-gallery{grid-template-columns:1fr 1fr}.route-gallery figure:first-child{grid-column:1/-1}.route-gallery figure:nth-child(n+2) img{height:290px;object-position:center}}

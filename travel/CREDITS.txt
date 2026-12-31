@@ -3,7 +3,7 @@ Shanyu Travel | Interactive membership prototype
 All member names, balances, invitations, itineraries, prices and rewards are illustrative.
 This browser-only demo does not process payments, bookings or personal information.
 
-Destination photography is used under the Unsplash License.
+Original four destination photographs are used under the Unsplash License.
 https://unsplash.com/license
 
 island.webp    Aleks Habarovs
@@ -20,3 +20,18 @@ https://unsplash.com/photos/snow-capped-mountains-overlook-a-frozen-lake-under-a
 
 The brand mark, alpine railway, gift, avatar and interface icons are original SVG artwork for this prototype.
 QR images encode public demo URLs without customer data.
+
+Additional real Hengshan (Hunan) photography (Wikimedia Commons; resized and WebP-converted; some UI and poster crops):
+hengshan.webp — Mount Heng in Hunan, 20150302.jpg — 王计 — CC BY 2.5
+https://commons.wikimedia.org/wiki/File:Mount_Heng_in_Hunan,_20150302.jpg
+https://creativecommons.org/licenses/by/2.5/
+hengshan-panorama.webp — 南岳衡山 - panoramio.jpg — 牛糞 — CC BY-SA 3.0 (the converted photograph remains under the same license)
+https://commons.wikimedia.org/wiki/File:南岳衡山_-_panoramio.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+hengshan-temple.webp — Zhurong Hall, Mount Heng (Hunan), picture8.jpg — Huangdan2060 — CC0 1.0
+https://commons.wikimedia.org/wiki/File:Zhurong_Hall,_Mount_Heng_(Hunan),_picture8.jpg
+https://creativecommons.org/publicdomain/zero/1.0/
+hengshan-stele.webp — 衡山祝融峰碑.jpg — 神樂坂秀吉 — CC0 1.0
+https://commons.wikimedia.org/wiki/File:衡山祝融峰碑.jpg
+https://creativecommons.org/publicdomain/zero/1.0/
+These independently licensed photos depict the destination, not evidence of an actual Shanyu departure or sponsorship.
